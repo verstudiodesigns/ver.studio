@@ -364,6 +364,9 @@ h3{font-size:1.25rem;line-height:1.2;font-weight:500;letter-spacing:-.01em}
 .photo .frame{position:relative;aspect-ratio:16/9;max-width:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:.8rem;border:1px dashed rgb(var(--cream-rgb) / .38);background:linear-gradient(135deg,rgb(var(--wine-rgb) / .3),rgb(10 9 12 / .45));color:var(--fg-dim);text-align:center}
 .photo .frame .ico{width:2rem;height:2rem;stroke-width:1.2;color:var(--wine-hi)}
 .photo .frame span{font-size:.7rem;font-weight:600;letter-spacing:.22em;line-height:1.8;text-transform:uppercase}
+.photo{position:relative}
+.photo img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;border:1px solid var(--line)}
+.photo::after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(180deg,transparent 60%,rgb(10 9 12 / .55))}
 .phil{position:relative;display:flex;flex-direction:column;gap:2.5rem;padding-left:2.25rem}
 .phil::before{content:"";position:absolute;left:.4rem;top:.6rem;bottom:.6rem;width:1px;background:var(--line)}
 .phil::after{content:"";position:absolute;left:.4rem;top:.6rem;width:1px;height:var(--fill,0%);max-height:calc(100% - 1.2rem);background:var(--wine-hi);transition:height .2s linear}
@@ -728,10 +731,7 @@ h3{font-size:1.25rem;line-height:1.2;font-weight:500;letter-spacing:-.01em}
       <p>Creemos que diseñar no es solamente hacer algo atractivo. Es encontrar la forma correcta de comunicar una idea.</p>
       <div class="who">
       <figure class="photo">
-        <div class="frame" role="img" aria-label="Espacio reservado para la foto de Emanuel Villagra">
-          <svg class="ico" aria-hidden="true"><use href="#i-social"/></svg>
-          <span>Foto de Emanuel Villagra<br>Formato 16:9</span>
-        </div>
+        <img src="media/equipo/emanuel-villagra.jpg?v=1" srcset="media/equipo/emanuel-villagra-800.jpg?v=1 800w, media/equipo/emanuel-villagra.jpg?v=1 1600w" sizes="(max-width:860px) 88vw, 40vw" width="1600" height="900" alt="Emanuel Villagra, fundador de VER Studio, trabajando frente a su notebook" loading="lazy" decoding="async">
       </figure>
       <div class="sign"><span>Emanuel Villagra</span><span>Fundador de VER Studio · Estudiante de la Licenciatura en Diseño y Animación Digital</span></div>
       </div>
